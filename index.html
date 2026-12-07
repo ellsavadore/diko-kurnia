@@ -292,13 +292,6 @@ main{max-width:480px;margin:0 auto;background:var(--paper);box-shadow:0 0 80px r
 .ticket .loc svg{display:block;margin:0 auto 6px;color:var(--rose)}
 .ticket .loc b{display:block;font:600 20px "Cormorant Garamond",serif}
 .acts{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
-.cal{margin:30px auto 0;max-width:340px;background:var(--paper);border-radius:24px;padding:22px 18px 16px;box-shadow:0 14px 34px rgba(28,42,77,.12);border:1px solid var(--pink2)}
-.cal h4{font:500 22px "Cormorant Garamond",serif;margin:0 0 10px}
-.cg{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:2px 0;font-size:14px}
-.cg span{position:relative;isolation:isolate;height:36px;display:grid;place-items:center}
-.cg .h{font-size:12px;font-weight:500;color:#B8647D}
-.cg .on{color:#fff;font-weight:500}
-.cg .on::before{content:"";position:absolute;inset:0;margin:auto;width:34px;height:34px;border-radius:50%;background:var(--navy);box-shadow:0 0 0 3px var(--pink2);z-index:-1}
 </style>
 <section class="band acara" id="acara">
   <svg class="cq ctl"><use href="#bouquet"/></svg>
@@ -319,11 +312,6 @@ main{max-width:480px;margin:0 auto;background:var(--paper);box-shadow:0 0 80px r
       <a class="btn" id="mapBtn" target="_blank" rel="noopener">Buka Google Maps</a>
       <a class="btn ghost" id="calBtn2" target="_blank" rel="noopener">Simpan Tanggal</a>
     </div>
-  </div>
-  <div class="cal rv">
-    <div class="script" style="font-size:38px;line-height:1.1;color:#B8647D">Catat Tanggalnya</div>
-    <h4>Januari 2027</h4>
-    <div class="cg" id="cg" role="img" aria-label="Kalender Januari 2027, tanggal 2 ditandai"></div>
   </div>
   <svg class="wave" viewBox="0 0 480 44" preserveAspectRatio="none" style="color:var(--paper)"><path d="M0 44V22C60 2 120 2 180 18S300 40 360 22 450 4 480 14V44z" fill="currentColor"/></svg>
 </section>
@@ -544,14 +532,6 @@ document.addEventListener('keydown', e => {
   if (e.key === 'ArrowLeft') show(cur - 1);
   if (e.key === 'ArrowRight') show(cur + 1);
 });
-
-/* Kalender Januari 2027 */
-{
-  const first = new Date(2027, 0, 1).getDay(), n = new Date(2027, 1, 0).getDate();
-  let k = ['Min','Sen','Sel','Rab','Kam','Jum','Sab'].map(d => `<span class="h">${d}</span>`).join('') + '<span></span>'.repeat(first);
-  for (let d = 1; d <= n; d++) k += `<span${d === 2 ? ' class="on"' : ''}>${d}</span>`;
-  $('cg').innerHTML = k;
-}
 
 /* Kilau di hero */
 {
