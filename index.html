@@ -29,6 +29,17 @@ img{display:block;max-width:100%}
 .btn.ghost{background:transparent;color:var(--navy);border:1px solid var(--navy);box-shadow:none}
 .btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--rose);outline-offset:2px}
 .bq{position:absolute;width:190px;height:146px;pointer-events:none;z-index:1}
+.eb{font:400 32px/1 "Great Vibes",cursive;color:#B8647D;margin:0 0 6px}
+.pk-bg{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72'%3E%3Cg fill='%23C9768E' fill-opacity='.13'%3E%3Ccircle cx='18' cy='14' r='3.2'/%3E%3Ccircle cx='23' cy='18' r='3.2'/%3E%3Ccircle cx='21' cy='24' r='3.2'/%3E%3Ccircle cx='15' cy='24' r='3.2'/%3E%3Ccircle cx='13' cy='18' r='3.2'/%3E%3Ccircle cx='54' cy='52' r='1.6'/%3E%3Ccircle cx='60' cy='60' r='1.1'/%3E%3Ccircle cx='46' cy='62' r='1.1'/%3E%3C/g%3E%3Ccircle cx='18' cy='19.5' r='2' fill='%23FFF6F8' fill-opacity='.7'/%3E%3C/svg%3E")}
+.cq{position:absolute;width:170px;height:130px;pointer-events:none;z-index:0}
+.cq.ctl{top:-8px;left:-62px;transform:rotate(12deg)}
+.cq.ctr{top:-8px;right:-62px;transform:scaleX(-1) rotate(12deg)}
+.cq.cbl{bottom:6px;left:-62px;transform:scaleY(-1) rotate(12deg)}
+.cq.cbr{bottom:6px;right:-62px;transform:scale(-1,-1) rotate(12deg)}
+.band>*:not(.cq):not(.wave):not(.bq){position:relative;z-index:1}
+.bq use,.cq use{transform-box:fill-box;transform-origin:50% 90%;animation:sway 7s ease-in-out infinite}
+.cq.ctr use,.cq.cbr use{animation-delay:-3s}
+@keyframes sway{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2deg)}}
 .wave{position:absolute;left:0;bottom:-1px;width:100%;height:44px;display:block;z-index:2}
 .div{display:block;width:150px;height:22px;margin:14px auto;color:var(--rose)}
 html.js .rv{opacity:0;transform:translateY(26px);transition:opacity 1s ease,transform 1s ease}
@@ -72,6 +83,7 @@ html.js .rv.on{opacity:1;transform:none}
     <use href="#bud" x="190" y="40" width="20" height="20"/><use href="#bud" x="20" y="70" width="16" height="16"/><use href="#bud" x="120" y="150" width="18" height="18"/>
     <g fill="#fff" opacity=".9"><circle cx="210" cy="125" r="3"/><circle cx="218" cy="118" r="2.2"/><circle cx="58" cy="44" r="2.6"/><circle cx="100" cy="160" r="2.4"/><circle cx="170" cy="40" r="2.2"/></g>
   </symbol>
+  <symbol id="spk" viewBox="0 0 24 24"><path d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12 7-1 11-5 12-12z" fill="currentColor"/></symbol>
   <symbol id="line" viewBox="0 0 150 22"><path d="M2 11h56M92 11h56" stroke="currentColor" stroke-width="1"/><use href="#rose" x="64" y="0" width="22" height="22"/><circle cx="58" cy="11" r="2" fill="currentColor"/><circle cx="92" cy="11" r="2" fill="currentColor"/></symbol>
 </svg>
 
@@ -149,6 +161,10 @@ main{max-width:480px;margin:0 auto;background:var(--paper);box-shadow:0 0 80px r
 .hero{background:radial-gradient(120% 70% at 50% 0%,#2A3B69 0%,var(--navy) 55%,var(--deep) 100%);color:#fff;padding-top:56px;padding-bottom:96px}
 .hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(circle,rgba(247,221,227,.5) 1px,transparent 1.5px);background-size:46px 46px;opacity:.25}
 .hero>*:not(.wave){position:relative}
+.hero::after{content:"D&N";position:absolute;left:50%;top:44%;transform:translate(-50%,-50%);font:400 clamp(220px,70vw,330px)/1 "Great Vibes",cursive;color:rgba(247,221,227,.05);white-space:nowrap;pointer-events:none}
+.hero>.sparks{position:absolute!important;inset:0;z-index:0!important;pointer-events:none}
+.spk{position:absolute;color:var(--pink);animation:tw 3.6s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:.12;scale:.6}50%{opacity:.85;scale:1}}
 .hero .pre{color:var(--pink);margin:0}
 .hero h1{font-size:clamp(56px,15vw,72px);line-height:1.05;margin:8px 0 0;color:#fff}
 .archw{position:relative;width:min(76%,300px);margin:30px auto 26px}
@@ -191,7 +207,7 @@ main{max-width:480px;margin:0 auto;background:var(--paper);box-shadow:0 0 80px r
 
 <!-- ============ AYAT ============ -->
 <style>
-.ayat{background:var(--pink);padding-bottom:96px}
+.ayat{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72'%3E%3Cg fill='%23C9768E' fill-opacity='.13'%3E%3Ccircle cx='18' cy='14' r='3.2'/%3E%3Ccircle cx='23' cy='18' r='3.2'/%3E%3Ccircle cx='21' cy='24' r='3.2'/%3E%3Ccircle cx='15' cy='24' r='3.2'/%3E%3Ccircle cx='13' cy='18' r='3.2'/%3E%3Ccircle cx='54' cy='52' r='1.6'/%3E%3Ccircle cx='60' cy='60' r='1.1'/%3E%3Ccircle cx='46' cy='62' r='1.1'/%3E%3C/g%3E%3Ccircle cx='18' cy='19.5' r='2' fill='%23FFF6F8' fill-opacity='.7'/%3E%3C/svg%3E"),var(--pink);padding-bottom:96px}
 .qcard{position:relative;background:var(--paper);border-radius:999px 999px 26px 26px;padding:70px 24px 34px;box-shadow:0 18px 44px rgba(28,42,77,.12)}
 .qcard::before{content:"";position:absolute;inset:8px;border:1px solid var(--pink2);border-radius:999px 999px 20px 20px;pointer-events:none}
 .qcard .bq{width:150px;height:116px;top:-34px;left:50%;transform:translateX(-50%)}
@@ -226,9 +242,12 @@ main{max-width:480px;margin:0 auto;background:var(--paper);box-shadow:0 0 80px r
 .amp{font:400 78px/1 "Great Vibes",cursive;color:var(--rose);margin:26px 0 18px}
 </style>
 <section class="band mp" id="mempelai">
+  <svg class="cq ctl"><use href="#bouquet"/></svg>
+  <svg class="cq cbr"><use href="#bouquet"/></svg>
   <p class="salam rv">Assalamu’alaikum Warahmatullahi Wabarakatuh</p>
   <p class="lead rv">Dengan memohon rahmat dan ridha Allah SWT, kami bermaksud menyelenggarakan akad nikah putra-putri kami:</p>
   <div class="person rv">
+    <p class="eb">Mempelai Pria</p>
     <div class="archw"><div class="arch"><img src="img/pria.jpg" alt="Diko Rafitra"></div><svg class="bq a"><use href="#bouquet"/></svg></div>
     <h3>Diko</h3>
     <p class="full">Diko Rafitra</p>
@@ -236,6 +255,7 @@ main{max-width:480px;margin:0 auto;background:var(--paper);box-shadow:0 0 80px r
   </div>
   <div class="amp rv" aria-hidden="true">&amp;</div>
   <div class="person rv">
+    <p class="eb">Mempelai Wanita</p>
     <div class="archw"><div class="arch"><img src="img/wanita.jpg" alt="Kurnia Rabiatul Najmi"></div><svg class="bq a"><use href="#bouquet"/></svg></div>
     <h3>Najmi</h3>
     <p class="full">Kurnia Rabiatul Najmi</p>
@@ -256,15 +276,17 @@ main{max-width:480px;margin:0 auto;background:var(--paper);box-shadow:0 0 80px r
 .tl li:last-child{margin:0}
 .tl .ic{position:absolute;left:0;top:14px;width:40px;height:40px;border-radius:50%;background:var(--navy);border:1px solid var(--pink2);display:grid;place-items:center}
 .tl .ic svg{width:26px;height:26px}
-.tl .box{background:linear-gradient(160deg,rgba(247,221,227,.12),rgba(247,221,227,.03));border:1px solid rgba(247,221,227,.28);border-radius:18px;padding:18px 18px 16px}
+.tl .cn{position:absolute;right:-12px;top:-16px;width:48px;height:48px;transform:rotate(18deg);filter:drop-shadow(0 5px 8px rgba(0,0,0,.35));z-index:2}
+.tl .box{position:relative;background:linear-gradient(160deg,rgba(247,221,227,.12),rgba(247,221,227,.03));border:1px solid rgba(247,221,227,.28);border-radius:18px;padding:18px 18px 16px}
 .tl .ph{margin:-6px -6px 14px;border-radius:13px;overflow:hidden;aspect-ratio:4/3;border:1px solid rgba(247,221,227,.35)}
-.tl .ph img{width:100%;height:100%;object-fit:cover}
+.tl .ph img{width:100%;height:100%;object-fit:cover;object-position:center 30%}
 .tl .when{font:italic 400 17px "Cormorant Garamond",serif;color:var(--pink2)}
 .tl h3{font:400 32px/1.1 "Great Vibes",cursive;margin:2px 0 8px;color:var(--pink)}
 .tl p{margin:0;font-size:15.5px;opacity:.92}
 </style>
 <section class="band story" id="kisah">
   <svg class="bq"><use href="#bouquet"/></svg>
+  <p class="eb rv" style="color:var(--pink2)">Our Love Story</p>
   <h2 class="rv">Kisah Cinta Kami</h2>
   <p class="sub it rv">Dari Agustus 2023 hingga hari ini</p>
   <ol class="tl" id="tl"></ol>
@@ -273,7 +295,7 @@ main{max-width:480px;margin:0 auto;background:var(--paper);box-shadow:0 0 80px r
 
 <!-- ============ ACARA ============ -->
 <style>
-.acara{background:var(--pink);padding-bottom:96px}
+.acara{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72'%3E%3Cg fill='%23C9768E' fill-opacity='.13'%3E%3Ccircle cx='18' cy='14' r='3.2'/%3E%3Ccircle cx='23' cy='18' r='3.2'/%3E%3Ccircle cx='21' cy='24' r='3.2'/%3E%3Ccircle cx='15' cy='24' r='3.2'/%3E%3Ccircle cx='13' cy='18' r='3.2'/%3E%3Ccircle cx='54' cy='52' r='1.6'/%3E%3Ccircle cx='60' cy='60' r='1.1'/%3E%3Ccircle cx='46' cy='62' r='1.1'/%3E%3C/g%3E%3Ccircle cx='18' cy='19.5' r='2' fill='%23FFF6F8' fill-opacity='.7'/%3E%3C/svg%3E"),var(--pink);padding-bottom:96px}
 .ticket{position:relative;background:var(--paper);border-radius:999px 999px 26px 26px;padding:84px 22px 34px;margin-top:62px;box-shadow:0 20px 46px rgba(28,42,77,.14)}
 .ticket::before{content:"";position:absolute;inset:9px;border:1px dashed var(--pink2);border-radius:999px 999px 20px 20px;pointer-events:none}
 .ticket .bq{width:160px;height:124px;top:-38px;left:50%;transform:translateX(-50%)}
@@ -286,8 +308,18 @@ main{max-width:480px;margin:0 auto;background:var(--paper);box-shadow:0 0 80px r
 .ticket .loc svg{display:block;margin:0 auto 6px;color:var(--rose)}
 .ticket .loc b{display:block;font:600 20px "Cormorant Garamond",serif}
 .acts{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.cal{margin:30px auto 0;max-width:340px;background:var(--paper);border-radius:24px;padding:22px 18px 16px;box-shadow:0 14px 34px rgba(28,42,77,.12);border:1px solid var(--pink2)}
+.cal h4{font:500 22px "Cormorant Garamond",serif;margin:0 0 10px}
+.cg{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:2px 0;font-size:14px}
+.cg span{position:relative;isolation:isolate;height:36px;display:grid;place-items:center}
+.cg .h{font-size:12px;font-weight:500;color:#B8647D}
+.cg .on{color:#fff;font-weight:500}
+.cg .on::before{content:"";position:absolute;inset:0;margin:auto;width:34px;height:34px;border-radius:50%;background:var(--navy);box-shadow:0 0 0 3px var(--pink2);z-index:-1}
 </style>
 <section class="band acara" id="acara">
+  <svg class="cq ctl"><use href="#bouquet"/></svg>
+  <svg class="cq ctr"><use href="#bouquet"/></svg>
+  <p class="eb rv">Save the Date</p>
   <h2 class="rv">Waktu &amp; Tempat</h2>
   <p class="it rv" style="margin:0">Insya Allah akan dilaksanakan pada:</p>
   <div class="ticket rv">
@@ -304,12 +336,17 @@ main{max-width:480px;margin:0 auto;background:var(--paper);box-shadow:0 0 80px r
       <a class="btn ghost" id="calBtn2" target="_blank" rel="noopener">Simpan Tanggal</a>
     </div>
   </div>
+  <div class="cal rv">
+    <div class="script" style="font-size:38px;line-height:1.1;color:#B8647D">Catat Tanggalnya</div>
+    <h4>Januari 2027</h4>
+    <div class="cg" id="cg" role="img" aria-label="Kalender Januari 2027, tanggal 2 ditandai"></div>
+  </div>
   <svg class="wave" viewBox="0 0 480 44" preserveAspectRatio="none" style="color:var(--paper)"><path d="M0 44V22C60 2 120 2 180 18S300 40 360 22 450 4 480 14V44z" fill="currentColor"/></svg>
 </section>
 
 <!-- ============ GALERI ============ -->
 <style>
-.gal{background:var(--paper)}
+.gal{background:radial-gradient(70% 30% at 0% 40%,rgba(237,185,198,.3),transparent 70%),radial-gradient(70% 30% at 100% 80%,rgba(237,185,198,.3),transparent 70%),var(--paper)}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:26px}
 .grid button{padding:0;border:0;border-radius:16px;overflow:hidden;cursor:zoom-in;aspect-ratio:2/3;background:var(--pink);box-shadow:0 10px 24px rgba(28,42,77,.12)}
 .grid button:nth-child(3n+2){border-radius:999px 999px 16px 16px}
@@ -325,6 +362,8 @@ main{max-width:480px;margin:0 auto;background:var(--paper);box-shadow:0 0 80px r
 #lb .btn{background:var(--pink);color:var(--navy);min-width:46px;padding:10px 16px}
 </style>
 <section class="band gal" id="galeri">
+  <svg class="cq ctr"><use href="#bouquet"/></svg>
+  <p class="eb rv">Our Moments</p>
   <h2 class="rv">Galeri Kami</h2>
   <svg class="div rv"><use href="#line"/></svg>
   <p class="it rv" style="margin:0">Sepenggal momen bahagia kami</p>
@@ -341,7 +380,7 @@ main{max-width:480px;margin:0 auto;background:var(--paper);box-shadow:0 0 80px r
 
 <!-- ============ RSVP / KONFIRMASI KEHADIRAN ============ -->
 <style>
-.rsvp{background:var(--pink);padding-bottom:96px}
+.rsvp{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72'%3E%3Cg fill='%23C9768E' fill-opacity='.13'%3E%3Ccircle cx='18' cy='14' r='3.2'/%3E%3Ccircle cx='23' cy='18' r='3.2'/%3E%3Ccircle cx='21' cy='24' r='3.2'/%3E%3Ccircle cx='15' cy='24' r='3.2'/%3E%3Ccircle cx='13' cy='18' r='3.2'/%3E%3Ccircle cx='54' cy='52' r='1.6'/%3E%3Ccircle cx='60' cy='60' r='1.1'/%3E%3Ccircle cx='46' cy='62' r='1.1'/%3E%3C/g%3E%3Ccircle cx='18' cy='19.5' r='2' fill='%23FFF6F8' fill-opacity='.7'/%3E%3C/svg%3E"),var(--pink);padding-bottom:96px}
 .form{display:grid;gap:8px;text-align:left;margin-top:24px;background:var(--paper);border-radius:999px 999px 24px 24px;padding:64px 20px 26px;box-shadow:0 16px 40px rgba(28,42,77,.12);position:relative}
 .form::before{content:"";position:absolute;inset:8px;border:1px solid var(--pink2);border-radius:999px 999px 18px 18px;pointer-events:none}
 .form>*{position:relative}
@@ -354,6 +393,8 @@ main{max-width:480px;margin:0 auto;background:var(--paper);box-shadow:0 0 80px r
 .ok{margin:6px 0 0;text-align:center;color:var(--navy)}
 </style>
 <section class="band rsvp" id="rsvp" hidden>
+  <svg class="cq ctl"><use href="#bouquet"/></svg>
+  <p class="eb rv">RSVP</p>
   <h2 class="rv">Konfirmasi Kehadiran</h2>
   <svg class="div rv"><use href="#line"/></svg>
   <p class="it rv" style="margin:0 auto;max-width:360px">Mohon mengisi form di bawah ini untuk konfirmasi kehadiran sekaligus menyampaikan ucapan Anda.</p>
@@ -386,6 +427,8 @@ main{max-width:480px;margin:0 auto;background:var(--paper);box-shadow:0 0 80px r
 .acc .btn{position:absolute;right:16px;bottom:16px;z-index:2;min-height:38px;padding:6px 14px;font-size:13px}
 </style>
 <section class="band gift" id="gift" hidden>
+  <svg class="cq ctr"><use href="#bouquet"/></svg>
+  <p class="eb rv">Tanda Kasih</p>
   <h2 class="rv">Wedding Gift</h2>
   <svg class="div rv"><use href="#line"/></svg>
   <p class="intro rv">Doa restu Anda merupakan karunia yang sangat berarti bagi kami. Dan jika memberi adalah ungkapan tanda kasih Anda, Anda dapat memberi kado secara cashless melalui:</p>
@@ -414,7 +457,7 @@ footer{background:var(--deep);color:rgba(255,255,255,.55);text-align:center;font
   <p class="rv">Atas kehadiran dan do’a restunya, kami ucapkan terima kasih.</p>
   <p class="salam it rv" style="font-size:21px">Wassalamu’alaikum Warahmatullahi Wabarakatuh</p>
   <div class="archw rv">
-    <div class="arch"><img src="img/cover.jpg" alt="Diko dan Najmi" loading="lazy"></div>
+    <div class="arch"><img src="img/g3.jpg" alt="Diko dan Najmi" loading="lazy" style="object-position:47% 30%"></div>
     <svg class="bq a"><use href="#bouquet"/></svg>
     <svg class="bq b"><use href="#bouquet"/></svg>
   </div>
@@ -473,14 +516,14 @@ const TAMU = {
 const STORY = [
   {img:'img/g4.jpg', when:'Agustus 2023', t:'Awal Pertemuan', p:'Agustus 2023 adalah awal dari kisah kami. Sebuah pertemuan sederhana yang tidak pernah kami sangka akan membawa kami pada perjalanan penuh cerita: dari saling mengenal, tumbuh rasa nyaman, hingga akhirnya memilih untuk melangkah bersama. Semua berawal dari momen di bulan Agustus 2023 yang kini menjadi kenangan terindah dalam hidup kami.'},
   {img:'img/g1.jpg', when:'Oktober 2023', t:'Menjalin Hubungan', p:'Oktober 2023 menjadi awal kami menjalin hubungan. Kami belajar saling mengenal, berbagi tawa, dan menghadapi berbagai cerita bersama. Dari obrolan ringan hingga saling bertukar cerita tentang masa depan, kami memutuskan untuk berjalan beriringan. Selama tiga tahun bersama, berbagai tawa, ujian, dan proses pendewasaan justru membuat kami semakin yakin bahwa satu sama lain adalah rumah untuk pulang.'},
-  {img:'img/g3.jpg', when:'Desember 2026', t:'Lamaran', p:'Desember 2026 menjadi langkah baru perjalanan cinta kami. Dengan restu orang tua dan penuh rasa syukur, kami melangsungkan lamaran sebagai tanda keseriusan untuk mengikat janji. Momen ini menjadi awal perjalanan kami menuju kehidupan baru sebagai pasangan seumur hidup: mengikat janji suci untuk selamanya, memulai ibadah terpanjang bersama.'}
+  {img:'img/cover.jpg', when:'Desember 2026', t:'Lamaran', p:'Desember 2026 menjadi langkah baru perjalanan cinta kami. Dengan restu orang tua dan penuh rasa syukur, kami melangsungkan lamaran sebagai tanda keseriusan untuk mengikat janji. Momen ini menjadi awal perjalanan kami menuju kehidupan baru sebagai pasangan seumur hidup: mengikat janji suci untuk selamanya, memulai ibadah terpanjang bersama.'}
 ];
 const ICON = ['<svg viewBox="0 0 24 24" fill="none" stroke="#EDB9C6" stroke-width="1.4"><circle cx="9" cy="9" r="4"/><circle cx="15" cy="15" r="4"/></svg>',
   '<svg viewBox="0 0 24 24" fill="#EDB9C6"><path d="M12 20s-7-4.4-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.6-7 10-7 10z"/></svg>',
   '<svg viewBox="0 0 24 24" fill="none" stroke="#EDB9C6" stroke-width="1.4"><circle cx="12" cy="15" r="5"/><path d="M9 6l3-3 3 3-3 4z" fill="#EDB9C6"/></svg>'];
 const GAL = [
   {s:'img/g1.jpg', c:'w'}, {s:'img/g2.jpg'}, {s:'img/cover.jpg'},
-  {s:'img/g3.jpg', c:'w'}, {s:'img/pria.jpg'}, {s:'img/wanita.jpg'},
+  {s:'img/gal-g3.jpg', c:'w'}, {s:'img/gal-pria.jpg'}, {s:'img/wanita.jpg'},
   {s:'img/g4.jpg', c:'f'}
 ];
 const TARGET = new Date('2027-01-02T00:00:00+07:00');
@@ -499,7 +542,7 @@ if (!nama && location.hash.length > 1) {
 if (nama) { $('gName').textContent = nama; $('fNama').value = nama; }
 
 /* Kisah cinta */
-$('tl').innerHTML = STORY.map((s, i) => `<li class="rv"><span class="ic">${ICON[i % 3]}</span><div class="box"><div class="ph"><img src="${s.img}" alt="${esc(s.t)}" loading="lazy"></div><span class="when">${esc(s.when)}</span><h3>${esc(s.t)}</h3><p>${esc(s.p)}</p></div></li>`).join('');
+$('tl').innerHTML = STORY.map((s, i) => `<li class="rv"><span class="ic">${ICON[i % 3]}</span><div class="box"><svg class="cn"><use href="#rose"/></svg><div class="ph"><img src="${s.img}" alt="${esc(s.t)}" loading="lazy"></div><span class="when">${esc(s.when)}</span><h3>${esc(s.t)}</h3><p>${esc(s.p)}</p></div></li>`).join('');
 
 /* Galeri + lightbox */
 $('grid').innerHTML = GAL.map((g, i) => `<button type="button" class="rv ${g.c || ''}" data-i="${i}" aria-label="Lihat foto ${i + 1}"><img src="${g.s}" alt="Foto Diko dan Najmi ${i + 1}" loading="lazy"></button>`).join('');
@@ -516,6 +559,23 @@ document.addEventListener('keydown', e => {
   if (e.key === 'ArrowLeft') show(cur - 1);
   if (e.key === 'ArrowRight') show(cur + 1);
 });
+
+/* Kalender Januari 2027 */
+{
+  const first = new Date(2027, 0, 1).getDay(), n = new Date(2027, 1, 0).getDate();
+  let k = ['Min','Sen','Sel','Rab','Kam','Jum','Sab'].map(d => `<span class="h">${d}</span>`).join('') + '<span></span>'.repeat(first);
+  for (let d = 1; d <= n; d++) k += `<span${d === 2 ? ' class="on"' : ''}>${d}</span>`;
+  $('cg').innerHTML = k;
+}
+
+/* Kilau di hero */
+{
+  const sp = document.createElement('div'); sp.className = 'sparks'; sp.setAttribute('aria-hidden', 'true');
+  [[8,5,12],[88,8,16],[20,22,10],[82,33,12],[6,48,14],[93,55,10],[13,74,12],[87,80,14],[50,3,10],[62,90,10]].forEach(([x, y, z], i) => {
+    sp.insertAdjacentHTML('beforeend', `<svg class="spk" style="left:${x}%;top:${y}%;width:${z}px;height:${z}px;animation-delay:${i * .45}s"><use href="#spk"/></svg>`);
+  });
+  $('home').prepend(sp);
+}
 
 /* Hitung mundur */
 const pad = n => String(n).padStart(2, '0');
